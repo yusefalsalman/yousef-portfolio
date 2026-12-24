@@ -17,11 +17,14 @@ export default function Hero() {
       <div className="hero-text">
         <div className="intro">
           <h1>Yousef Salman</h1>
-          <p className="role">Full-Stack .NET &amp; React Developer</p>
+          <p className="role">
+            Full-Stack .NET Developer
+            <span>ASP.NET Core, PostgreSQL &amp; React</span>
+          </p>
           <p className="lead">
-            I build web applications with ASP.NET Core, C# and React. I specialize in creating
-            polished, responsive front ends and connecting them to reliable APIs and relational
-            databases.
+            I specialize in the back end: secure REST APIs with C# and ASP.NET Core, relational
+            databases, and transactions that keep data correct. For the front end, I use React and
+            TypeScript.
           </p>
           <div className="actions">
             <a className="button" href={resume} target="_blank" rel="noopener noreferrer">View CV</a>

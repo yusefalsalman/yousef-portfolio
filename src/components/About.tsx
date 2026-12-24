@@ -4,12 +4,13 @@ export default function About() {
       <h2>About me</h2>
       <div>
         <p className="lead">
-          I am a full-stack developer specializing in ASP.NET Core and C#. I design RESTful APIs
-          and relational databases with SQL Server and PostgreSQL, and I build responsive,
-          accessible user interfaces with React.
+          The back end is where I do my best work. I design REST APIs with ASP.NET Core, model
+          relational databases with EF Core, and handle authentication, permissions and concurrent
+          updates.
         </p>
         <p>
-          With a front end focus, I connect polished user experiences to reliable back-end services.
+          For the front end, I use React and TypeScript to build the interfaces on top of those
+          APIs, so I can take a feature from the database all the way to the screen.
         </p>
         <p>
           I study Artificial Intelligence at Tafila Technical University and graduate in June 2027.

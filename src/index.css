@@ -57,6 +57,7 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .intro { display: grid; gap: 18px; }
 h1 { font-size: clamp(50px, 7.4vw, 124px); font-weight: 900; line-height: .92; }
 .role { font-size: clamp(21px, 2.1vw, 32px); font-weight: 700; line-height: 1.2; color: var(--teal); }
+.role span { display: block; margin-top: 6px; font-size: .72em; font-weight: 600; color: var(--ink); }
 .lead { font-size: clamp(18px, 1.5vw, 22px); line-height: 1.5; max-width: 54ch; }
 .intro .actions { margin-top: 6px; }
 .facts { margin: 0; display: flex; flex-wrap: wrap; gap: 14px 36px; padding-top: 18px; border-top: 2px solid var(--ink); }
