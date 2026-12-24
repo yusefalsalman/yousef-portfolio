@@ -32,7 +32,9 @@ export default function Hero() {
           <div><dt>Studying</dt><dd>B.Sc. in Artificial Intelligence</dd></div>
         </dl>
       </div>
-      <img src={avatar} alt="Yousef Salman in a dark suit" width="622" height="806" />
+      <div className="portrait">
+        <img src={avatar} alt="Yousef Salman in a dark suit" width="450" height="450" />
+      </div>
     </header>
   );
 }
