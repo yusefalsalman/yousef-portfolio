@@ -5,13 +5,16 @@ import { LINKS } from '../data/links';
 export default function Hero() {
   return (
     <header className="hero" id="top">
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div className="portrait">
+        <img src={avatar} alt="Yousef Salman in a dark suit" width="450" height="450" />
+      </div>
       <div className="hero-text">
-        <nav aria-label="Main">
-          <a href="#about">About</a>
-          <a href="#work">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
-        </nav>
         <div className="intro">
           <h1>Yousef Salman</h1>
           <p className="role">Full-Stack .NET &amp; React Developer</p>
@@ -31,9 +34,6 @@ export default function Hero() {
           <div><dt>Open to</dt><dd>Remote and on-site work</dd></div>
           <div><dt>Studying</dt><dd>B.Sc. in Artificial Intelligence</dd></div>
         </dl>
-      </div>
-      <div className="portrait">
-        <img src={avatar} alt="Yousef Salman in a dark suit" width="450" height="450" />
       </div>
     </header>
   );
