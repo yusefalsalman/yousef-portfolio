@@ -45,6 +45,19 @@ h2 { font-size: clamp(34px, 4.6vw, 64px); }
 .button:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .button.line { background: transparent; color: inherit; border-color: currentColor; }
 
+/* Scrollbar: Chrome, Edge and Safari, then Firefox */
+::-webkit-scrollbar { width: 14px; height: 14px; }
+::-webkit-scrollbar-track { background: var(--ground); }
+::-webkit-scrollbar-thumb {
+  background: var(--teal); background-clip: padding-box;
+  border: 3px solid transparent; border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: var(--ink); }
+::-webkit-scrollbar-thumb:active { background-color: var(--yellow); }
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-color: var(--teal) var(--ground); }
+}
+
 /* Hero */
 .hero { overflow-x: clip; min-height: 100svh; display: grid; grid-template: auto 1fr / minmax(0, 7fr) minmax(0, 5fr); }
 .portrait { grid-area: 1 / 2 / 3 / 3; position: relative; place-self: center; width: min(76%, 58svh, 470px); aspect-ratio: 1; margin-right: 4vw; }
