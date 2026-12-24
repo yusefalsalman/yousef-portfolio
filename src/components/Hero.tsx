@@ -32,14 +32,7 @@ export default function Hero() {
           <div><dt>Studying</dt><dd>B.Sc. in Artificial Intelligence</dd></div>
         </dl>
       </div>
-      <div className="hero-side">
-        <img src={avatar} alt="Yousef Salman in a dark suit" width="600" height="505" />
-        <a className="now" href="#work">
-          <span>Building now</span>
-          <strong>Multi-Tenant E-Commerce</strong>
-          <span>Many stores share one database, and none of them can see the others.</span>
-        </a>
-      </div>
+      <img src={avatar} alt="Yousef Salman in a dark suit" width="622" height="806" />
     </header>
   );
 }
