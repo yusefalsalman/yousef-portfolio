@@ -105,9 +105,18 @@ h1 { font-size: clamp(50px, 7.4vw, 124px); font-weight: 900; line-height: .92; }
 
 /* Skills */
 .skills { position: relative; background: var(--white); padding: clamp(48px, 7vw, 104px) var(--gutter); }
-.skill-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 32px; padding-top: 40px; }
-.skills h3 { font-size: 20px; padding-bottom: 12px; border-bottom: 4px solid var(--teal); }
-.skills li { font-size: clamp(18px, 1.6vw, 23px); font-weight: 500; padding: 9px 0; border-bottom: 1px solid #dbe1de; }
+.skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 52px clamp(32px, 6vw, 96px); padding-top: 40px; }
+.skills h3 { font-size: 22px; padding-bottom: 12px; border-bottom: 4px solid var(--teal); }
+.skills ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(106px, 1fr)); gap: 28px 6px; padding-top: 28px; }
+.skills li { display: grid; justify-items: center; align-content: start; gap: 12px; text-align: center; font-weight: 600; line-height: 1.25; }
+.skills li img, .skills li svg { width: 52px; height: 52px; color: var(--teal); transition: transform .3s cubic-bezier(.3, 1.8, .5, 1); }
+.skills li:hover img, .skills li:hover svg { transform: translateY(-8px) rotate(-8deg) scale(1.18); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .skills:not(.seen) li { opacity: 0; }
+  .skills.seen li { animation: pop .55s cubic-bezier(.3, 1.5, .5, 1) backwards; }
+  @keyframes pop { from { opacity: 0; transform: translateY(26px) scale(.6); } }
+}
 
 /* Contact */
 .contact { position: relative; background: var(--teal); color: var(--white); padding: clamp(48px, 7vw, 104px) var(--gutter) 28px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px clamp(32px, 6vw, 96px); }
@@ -130,8 +139,9 @@ form [role=status] { min-height: 1.6em; font-weight: 600; }
   .hero-text { padding-right: var(--gutter); }
   .hero > img { height: auto; max-height: 560px; }
   h1 { font-size: min(17vw, 120px); }
-  .skill-grid { grid-template-columns: 1fr 1fr; }
+  .skill-grid { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .skills li img, .skills li svg { transition: none; }
 }

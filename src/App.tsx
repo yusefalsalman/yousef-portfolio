@@ -10,8 +10,8 @@ export default function App() {
       <a className="skip" href="#work">Skip to projects</a>
       <Hero />
       <main>
-        <Projects />
         <About />
+        <Projects />
         <Skills />
         <Contact />
       </main>

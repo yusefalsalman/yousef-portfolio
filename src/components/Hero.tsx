@@ -7,8 +7,8 @@ export default function Hero() {
     <header className="hero" id="top">
       <div className="hero-text">
         <nav aria-label="Main">
-          <a href="#work">Projects</a>
           <a href="#about">About</a>
+          <a href="#work">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#contact">Contact</a>
         </nav>
