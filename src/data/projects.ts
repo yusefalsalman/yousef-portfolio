@@ -15,6 +15,18 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'stores',
+    name: 'Multi-Tenant E-Commerce',
+    summary: 'Many stores share one database, and none of them can see the others.',
+    details: [
+      'Reads are filtered by store, and writes to another store are refused.',
+      'Vendor access is checked on every request, so removing a vendor takes effect at once.',
+      'Integration tests cover sign-in, sessions and store access.',
+    ],
+    stack: 'ASP.NET Core, Clean Architecture, MediatR, Identity, PostgreSQL',
+    github: 'https://github.com/yusefalsalman/Multi-Tenant-E-Commerce-Platform',
+  },
+  {
     id: 'wms',
     name: 'Warehouse Management System',
     summary: 'Stock moves between warehouses without the count ever going wrong.',
@@ -41,18 +53,6 @@ export const PROJECTS: Project[] = [
     github: 'https://github.com/yusefalsalman/NovaPay',
     live: 'https://nova-pay-rho.vercel.app/',
     image: novaPay,
-  },
-  {
-    id: 'stores',
-    name: 'Multi-Tenant E-Commerce',
-    summary: 'Many stores share one database, and none of them can see the others.',
-    details: [
-      'Reads are filtered by store, and writes to another store are refused.',
-      'Vendor access is checked on every request, so removing a vendor takes effect at once.',
-      'Integration tests cover sign-in, sessions and store access.',
-    ],
-    stack: 'ASP.NET Core, Clean Architecture, MediatR, Identity, PostgreSQL',
-    github: 'https://github.com/yusefalsalman/Multi-Tenant-E-Commerce-Platform',
   },
   {
     id: 'booking',

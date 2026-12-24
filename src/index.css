@@ -97,9 +97,7 @@ h1 { font-size: clamp(50px, 7.4vw, 124px); font-weight: 900; line-height: .92; }
 .isolation small { font-size: 14px; }
 
 /* Each project slides over the previous one while scrolling */
-@media (min-width: 901px) and (min-height: 680px) {
-  .panel { position: sticky; top: 0; min-height: 100svh; }
-}
+.panel { position: sticky; top: 0; min-height: 100svh; }
 
 /* About */
 .about { background: var(--stone); padding: clamp(48px, 7vw, 104px) var(--gutter); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(28px, 5vw, 80px); }
