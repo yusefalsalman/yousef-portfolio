@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
 
 const STORES = ['Coffee shop', 'Bookstore', 'Bike shop'];
 const ROWS = [
@@ -25,15 +24,10 @@ export default function StoreIsolation() {
         {ROWS.map((row) => {
           const mine = row.store === store;
           return (
-            <motion.li
-              key={row.product}
-              className={mine ? 'mine' : ''}
-              animate={{ x: mine ? 0 : 18, opacity: mine ? 1 : 0.88 }}
-              transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-            >
+            <li key={row.product} className={mine ? 'mine' : ''}>
               <span>{mine ? row.product : 'Hidden'}</span>
               <span>{mine ? STORES[row.store] : 'Another store'}</span>
-            </motion.li>
+            </li>
           );
         })}
       </ul>

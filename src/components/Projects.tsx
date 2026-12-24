@@ -1,16 +1,9 @@
-import { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
 import { PROJECTS, type Project } from '../data/projects';
 import StoreIsolation from './StoreIsolation';
 
 function ProjectPanel({ project }: { project: Project }) {
-  const ref = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'start start'] });
-  const rotate = useTransform(scrollYProgress, [0, 1], [5, 0]);
-  const y = useTransform(scrollYProgress, [0, 1], [90, 0]);
-
   return (
-    <article className={`panel ${project.id}`} ref={ref}>
+    <article className={`panel ${project.id}`}>
       <div className="panel-text">
         <h3>{project.name}</h3>
         <p className="summary">{project.summary}</p>
@@ -23,11 +16,11 @@ function ProjectPanel({ project }: { project: Project }) {
           <a className="button line" href={project.github} target="_blank" rel="noopener noreferrer">View code</a>
         </div>
       </div>
-      <motion.div className="panel-visual" style={{ rotate, y }}>
+      <div className="panel-visual">
         {project.image
           ? <img src={project.image} alt={`${project.name} screen`} loading="lazy" width="1350" height="681" />
           : <StoreIsolation />}
-      </motion.div>
+      </div>
     </article>
   );
 }
