@@ -28,7 +28,7 @@ export default function StoreIsolation() {
             <motion.li
               key={row.product}
               className={mine ? 'mine' : ''}
-              animate={{ x: mine ? 0 : 18, opacity: mine ? 1 : 0.72 }}
+              animate={{ x: mine ? 0 : 18, opacity: mine ? 1 : 0.88 }}
               transition={{ type: 'spring', stiffness: 260, damping: 24 }}
             >
               <span>{mine ? row.product : 'Hidden'}</span>

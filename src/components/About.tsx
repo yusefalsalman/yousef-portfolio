@@ -3,7 +3,7 @@ import avatar from '../assets/avatar.jpg';
 export default function About() {
   return (
     <section id="about" className="about">
-      <img src={avatar} alt="Yousef Salman in a dark suit" loading="lazy" width="476" height="476" />
+      <img src={avatar} alt="Yousef Salman in a dark suit" loading="lazy" width="519" height="587" />
       <div>
         <h2>Front end first, then everything behind it</h2>
         <p>

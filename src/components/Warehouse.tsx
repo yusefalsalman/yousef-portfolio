@@ -4,8 +4,8 @@ import { EdgesGeometry, Group, MathUtils, OrthographicCamera, Vector3 } from 'th
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
 import type { CrateState, Owner, Rack } from '../hooks/useTransferDemo';
 
-const INK = '#22101c';
-const CRATE_COLOURS: Record<Owner, string> = { none: '#d99a62', first: '#ffd23f', second: '#ffffff' };
+const INK = '#15272b';
+const CRATE_COLOURS: Record<Owner, string> = { none: '#d99a62', first: '#eeb02f', second: '#2b8a88' };
 const RACK_X: Record<Rack, number> = { A: -2.75, B: 2.75 };
 const POSTS = [-1.72, 1.72].flatMap((x) => [-0.62, 0.62].map((z) => [x, z] as const));
 
@@ -70,7 +70,7 @@ function RackFrame({ x, holder }: { x: number; holder: Owner }) {
       {[0.11, 1.31, 2.51].map((y) => (
         <mesh key={y} position={[0, y, 0]} castShadow receiveShadow>
           <boxGeometry args={[3.56, 0.12, 1.3]} />
-          <meshStandardMaterial color="#5b2740" roughness={0.7} />
+          <meshStandardMaterial color="#3f5960" roughness={0.7} />
         </mesh>
       ))}
       {holder !== 'none' && (
@@ -118,7 +118,7 @@ export default function Warehouse({ crates, holder, still, visible }: Props) {
       aria-hidden="true"
     >
       <Rig still={still} />
-      <hemisphereLight args={['#ffffff', '#ff9c7d', 1.7]} />
+      <hemisphereLight args={['#ffffff', '#b9cbc4', 1.7]} />
       <directionalLight
         position={[-5, 9, 7]}
         intensity={2.3}
@@ -132,7 +132,7 @@ export default function Warehouse({ crates, holder, still, visible }: Props) {
       />
       <mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
         <planeGeometry args={[60, 60]} />
-        <shadowMaterial color={INK} opacity={0.28} />
+        <shadowMaterial color={INK} opacity={0.18} />
       </mesh>
       <RackFrame x={RACK_X.A} holder={holder} />
       <RackFrame x={RACK_X.B} holder={holder} />

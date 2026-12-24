@@ -59,12 +59,12 @@ export function useTransferDemo() {
 
       if (useLocks) {
         setHolder('first');
-        setMessage('Yellow locks both stock rows. White has to wait.');
+        setMessage('Yellow locks both stock rows. Teal has to wait.');
         await wait(1100, signal);
         await move([7, 6, 5], 4);
         setRecorded({ A: 5, B: 7 });
         setHolder('second');
-        setMessage('Yellow commits. White now reads the updated stock.');
+        setMessage('Yellow commits. Teal now reads the updated stock.');
         await wait(1100, signal);
         await move([4, 3], 7);
         setRecorded({ A: 3, B: 9 });
@@ -78,7 +78,7 @@ export function useTransferDemo() {
         setMessage('Yellow saves 5 and 7.');
         await wait(1200, signal);
         setRecorded({ A: 6, B: 6 });
-        setMessage('White overwrites it with 6 and 6. The database is now off by 3 crates.');
+        setMessage('Teal overwrites it with 6 and 6. The database is now off by 3 crates.');
       }
       setRunning(false);
     } catch (error) {
