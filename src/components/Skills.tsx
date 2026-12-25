@@ -1,11 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { SKILL_GROUPS, type Skill } from '../data/skills';
-
-function SkillIcon({ icon: Icon }: Pick<Skill, 'icon'>) {
-  return typeof Icon === 'string'
-    ? <img src={Icon} alt="" width="52" height="52" />
-    : <Icon size={48} strokeWidth={1.6} aria-hidden="true" />;
-}
+import { SKILL_GROUPS } from '../data/skills';
 
 export default function Skills() {
   const ref = useRef<HTMLElement>(null);
@@ -34,7 +28,7 @@ export default function Skills() {
             <ul>
               {group.skills.map((skill, i) => (
                 <li key={skill.name} style={{ animationDelay: `${i * 70}ms` }}>
-                  <SkillIcon icon={skill.icon} />
+                  <img src={skill.icon} alt="" width="52" height="52" />
                   <span>{skill.name}</span>
                 </li>
               ))}
