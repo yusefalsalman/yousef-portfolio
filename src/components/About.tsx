@@ -13,7 +13,8 @@ export default function About() {
           APIs, so I can take a feature from the database all the way to the screen.
         </p>
         <p>
-          I study Artificial Intelligence at Tafila Technical University and graduate in June 2027.
+          Fresh graduate from June 2027, with a B.Sc. in Artificial Intelligence from Tafila
+          Technical University.
         </p>
       </div>
     </section>
