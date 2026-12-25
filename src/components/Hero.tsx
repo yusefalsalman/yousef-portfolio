@@ -35,7 +35,7 @@ export default function Hero() {
         <dl className="facts">
           <div><dt>Based in</dt><dd>Amman, Jordan</dd></div>
           <div><dt>Open to</dt><dd>Remote and on-site work</dd></div>
-          <div><dt>Studying</dt><dd>B.Sc. in Artificial Intelligence</dd></div>
+          <div><dt>Education</dt><dd>B.Sc. in Artificial Intelligence</dd></div>
         </dl>
       </div>
     </header>
