@@ -132,14 +132,14 @@ h1 { font-size: clamp(50px, 7.4vw, 124px); font-weight: 900; line-height: .92; }
 .skills h3 { font-size: 22px; padding-bottom: 12px; border-bottom: 4px solid var(--teal); }
 .skills ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(106px, 1fr)); gap: 28px 6px; padding-top: 28px; }
 .skills li { position: relative; isolation: isolate; display: grid; justify-items: center; align-content: start; gap: 12px; text-align: center; font-weight: 600; line-height: 1.25; }
-.skills li img, .skills li svg { width: 52px; height: 52px; color: var(--teal); transition: transform .35s ease; }
+.skills li img { width: 52px; height: 52px; transition: transform .35s ease; }
 .skills li::before {
   content: ''; position: absolute; z-index: -1; top: 26px; left: 50%; width: 124px; height: 124px;
   background: radial-gradient(circle, rgb(240 192 79 / .6), rgb(240 192 79 / .22) 42%, transparent 70%);
   opacity: 0; transform: translate(-50%, -50%) scale(.6);
   transition: opacity .35s ease, transform .35s ease;
 }
-.skills li:hover img, .skills li:hover svg { transform: scale(1.22); }
+.skills li:hover img { transform: scale(1.22); }
 .skills li:hover::before { opacity: 1; transform: translate(-50%, -50%); }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -184,7 +184,7 @@ form [role=status] { min-height: 1.6em; font-weight: 600; }
   .skill-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .skills ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 8px; padding-top: 22px; }
   .skills li { width: 94px; gap: 8px; font-size: 14px; }
-  .skills li img, .skills li svg { width: 36px; height: 36px; }
+  .skills li img { width: 36px; height: 36px; }
   .skills li::before { top: 18px; width: 92px; height: 92px; }
 
   form { text-align: start; }
@@ -196,5 +196,5 @@ form [role=status] { min-height: 1.6em; font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .skills li img, .skills li svg, .skills li::before { transition: none; }
+  .skills li img, .skills li::before { transition: none; }
 }

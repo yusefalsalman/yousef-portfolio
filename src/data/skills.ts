@@ -1,6 +1,3 @@
-import {
-  ArrowLeftRight, CloudUpload, FlaskConical, KeyRound, Layers, ListTree, Lock, Zap, type LucideIcon,
-} from 'lucide-react';
 import csharp from 'devicon/icons/csharp/csharp-original.svg';
 import docker from 'devicon/icons/docker/docker-original.svg';
 import dotnet from 'devicon/icons/dotnetcore/dotnetcore-original.svg';
@@ -16,9 +13,17 @@ import swagger from 'devicon/icons/swagger/swagger-original.svg';
 import tailwind from 'devicon/icons/tailwindcss/tailwindcss-original.svg';
 import typescript from 'devicon/icons/typescript/typescript-original.svg';
 import vercel from 'devicon/icons/vercel/vercel-original.svg';
+import concurrency from '../assets/skills/concurrency.svg';
+import dapper from '../assets/skills/dapper.png';
+import efcore from '../assets/skills/efcore.svg';
+import indexing from '../assets/skills/indexing.svg';
+import jwt from '../assets/skills/jwt.svg';
+import render from '../assets/skills/render.svg';
+import transactions from '../assets/skills/transactions.svg';
+import xunit from '../assets/skills/xunit.svg';
 
-/** A brand logo (image URL), or a line icon for skills that have no logo. */
-export interface Skill { name: string; icon: string | LucideIcon }
+/** `icon` is the URL of the logo. Transactions, concurrency and indexing have no logo, so theirs are drawn. */
+export interface Skill { name: string; icon: string }
 
 export const SKILL_GROUPS: { name: string; skills: Skill[] }[] = [
   {
@@ -26,10 +31,10 @@ export const SKILL_GROUPS: { name: string; skills: Skill[] }[] = [
     skills: [
       { name: 'C#', icon: csharp },
       { name: 'ASP.NET Core', icon: dotnet },
-      { name: 'EF Core', icon: Layers },
-      { name: 'Dapper', icon: Zap },
-      { name: 'JWT and roles', icon: KeyRound },
-      { name: 'xUnit', icon: FlaskConical },
+      { name: 'EF Core', icon: efcore },
+      { name: 'Dapper', icon: dapper },
+      { name: 'JWT and roles', icon: jwt },
+      { name: 'xUnit', icon: xunit },
     ],
   },
   {
@@ -37,9 +42,9 @@ export const SKILL_GROUPS: { name: string; skills: Skill[] }[] = [
     skills: [
       { name: 'PostgreSQL', icon: postgresql },
       { name: 'SQL Server', icon: sqlServer },
-      { name: 'Transactions', icon: ArrowLeftRight },
-      { name: 'Concurrency', icon: Lock },
-      { name: 'Indexing', icon: ListTree },
+      { name: 'Transactions', icon: transactions },
+      { name: 'Concurrency', icon: concurrency },
+      { name: 'Indexing', icon: indexing },
     ],
   },
   {
@@ -61,7 +66,7 @@ export const SKILL_GROUPS: { name: string; skills: Skill[] }[] = [
       { name: 'Swagger', icon: swagger },
       { name: 'Postman', icon: postman },
       { name: 'Vercel', icon: vercel },
-      { name: 'Render', icon: CloudUpload },
+      { name: 'Render', icon: render },
     ],
   },
 ];
